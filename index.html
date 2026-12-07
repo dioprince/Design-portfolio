@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Principal Product & Data Visualization Designer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: '#09090B',
+            surface: '#111115',
+            surfaceHover: '#18181F',
+            borderSubtle: 'rgba(255, 255, 255, 0.08)',
+            accentCyan: '#22D3EE',
+            accentEmerald: '#10B981',
+            accentAmber: '#F59E0B',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #09090B;
+      color: #F4F4F5;
+      font-family: 'Inter', sans-serif;
+    }
+    .glass-panel {
+      background: rgba(17, 17, 21, 0.78);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .grid-bg {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+  </style>
+</head>
+<body class="min-h-screen grid-bg selection:bg-cyan-500/30 selection:text-cyan-200">
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 glass-panel border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" onclick="closeModal(); return false;" class="flex items-center gap-3 group">
+        <span class="w-8 h-8 rounded-lg bg-cyan-400/10 border border-cyan-400/30 flex items-center justify-center font-mono text-xs font-semibold text-cyan-300 group-hover:bg-cyan-400/20 transition">AR</span>
+        <div>
+          <span class="font-display font-bold text-sm tracking-tight text-white">Alex Rivera</span>
+          <span class="hidden sm:inline text-xs text-zinc-400 ml-2 font-mono">/ Product & Data Design</span>
+        </div>
+      </a>
+      <nav class="flex items-center gap-6 text-sm text-zinc-400">
+        <a href="#work" class="hover:text-white transition">Work</a>
+        <button onclick="openModal()" class="hover:text-cyan-300 transition font-medium text-cyan-400/90">LogiPulse Case Study</button>
+        <a href="#contact" class="px-3.5 py-1.5 rounded-lg bg-white text-zinc-950 font-medium hover:bg-zinc-200 transition text-xs">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-6 pt-16 pb-14">
+    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-mono mb-6">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+      Available for Principal Product & Design Systems Roles
+    </div>
+    <h1 class="font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-white max-w-4xl leading-[1.08]">
+      Designing high-clarity interfaces for <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-400 to-emerald-300">complex data</span> and real-time decisions.
+    </h1>
+    <p class="mt-6 text-lg text-zinc-400 max-w-2xl leading-relaxed">
+      I craft operational telemetry, predictive analytics tools, and resilient design systems that turn dense multi-variable signals into calm, actionable interfaces.
+    </p>
+    <div class="mt-8 flex flex-wrap items-center gap-4">
+      <button onclick="openModal()" class="px-5 py-3 rounded-xl bg-cyan-400 text-zinc-950 font-semibold text-sm hover:bg-cyan-300 transition shadow-lg shadow-cyan-500/15">
+        Explore LogiPulse AI Case Study
+      </button>
+      <a href="#work" class="px-5 py-3 rounded-xl bg-surface border border-white/10 text-zinc-200 font-medium text-sm hover:bg-surfaceHover transition">
+        View Selected Work
+      </a>
+    </div>
+
+    <!-- Key Metrics Strip -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-14">
+      <div class="glass-panel rounded-2xl p-5">
+        <div class="font-mono text-2xl font-semibold text-white">34%</div>
+        <div class="text-xs text-zinc-400 mt-1">Faster operator incident triage</div>
+      </div>
+      <div class="glass-panel rounded-2xl p-5">
+        <div class="font-mono text-2xl font-semibold text-cyan-300">120+</div>
+        <div class="text-xs text-zinc-400 mt-1">Accessible UI tokens & components</div>
+      </div>
+      <div class="glass-panel rounded-2xl p-5">
+        <div class="font-mono text-2xl font-semibold text-emerald-300">99.2%</div>
+        <div class="text-xs text-zinc-400 mt-1">Forecast confidence clarity score</div>
+      </div>
+      <div class="glass-panel rounded-2xl p-5">
+        <div class="font-mono text-2xl font-semibold text-amber-300">8+ Yrs</div>
+        <div class="text-xs text-zinc-400 mt-1">Enterprise & consumer product craft</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Work Grid -->
+  <section id="work" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+      <div>
+        <h2 class="font-display text-2xl font-bold text-white">Selected Case Studies</h2>
+        <p class="text-sm text-zinc-400 mt-1">Interactive previews across predictive operations, design systems, and financial clarity.</p>
+      </div>
+      <div class="flex flex-wrap gap-2" id="filter-buttons">
+        <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono bg-white text-zinc-950 font-semibold">All</button>
+        <button data-filter="analytics" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono bg-surface text-zinc-400 border border-white/10 hover:text-white">Data & AI</button>
+        <button data-filter="systems" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono bg-surface text-zinc-400 border border-white/10 hover:text-white">Design Systems</button>
+        <button data-filter="fintech" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-mono bg-surface text-zinc-400 border border-white/10 hover:text-white">FinTech</button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6" id="projects-grid">
+      <!-- Flagship Card: LogiPulse AI -->
+      <article data-category="analytics" onclick="openModal()" class="cursor-pointer group glass-panel rounded-2xl p-6 flex flex-col justify-between hover:border-cyan-400/40 transition">
+        <div>
+          <div class="flex items-center justify-between text-xs font-mono mb-4">
+            <span class="text-cyan-300 bg-cyan-400/10 px-2.5 py-1 rounded-md border border-cyan-400/20">FLAGSHIP CASE STUDY</span>
+            <span class="text-zinc-500">2026</span>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white group-hover:text-cyan-300 transition">LogiPulse AI</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+            Predictive supply chain & corridor risk command center with scenario simulation and explainable routing recommendations.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono">
+          <span class="text-emerald-300">-18.4% transit delay</span>
+          <span class="text-cyan-300 group-hover:translate-x-1 transition-transform">Open Sandbox →</span>
+        </div>
+      </article>
+
+      <!-- Card 2: Prism Token System -->
+      <article data-category="systems" class="glass-panel rounded-2xl p-6 flex flex-col justify-between hover:border-white/20 transition">
+        <div>
+          <div class="flex items-center justify-between text-xs font-mono mb-4">
+            <span class="text-zinc-300 bg-white/5 px-2.5 py-1 rounded-md border border-white/10">DESIGN SYSTEM</span>
+            <span class="text-zinc-500">2025</span>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">Prism Multi-Brand UI</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+            Semantic design token architecture unifying web, iOS, and dense analytical tables with automated WCAG AAA contrast checks.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono text-zinc-400">
+          <span>6 product squads</span>
+          <span>Figma + Code Tokens</span>
+        </div>
+      </article>
+
+      <!-- Card 3: TreasuryFlow -->
+      <article data-category="fintech" class="glass-panel rounded-2xl p-6 flex flex-col justify-between hover:border-white/20 transition">
+        <div>
+          <div class="flex items-center justify-between text-xs font-mono mb-4">
+            <span class="text-amber-300 bg-amber-400/10 px-2.5 py-1 rounded-md border border-amber-400/20">FINTECH & FORECASTING</span>
+            <span class="text-zinc-500">2025</span>
+          </div>
+          <h3 class="font-display text-xl font-bold text-white">TreasuryFlow</h3>
+          <p class="text-sm text-zinc-400 mt-2 leading-relaxed">
+            Cash-flow runway and working-capital stress tester built for growing operations teams managing multi-currency payables.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs font-mono text-zinc-400">
+          <span>+41% weekly active use</span>
+          <span>Cash & Risk Modeling</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="max-w-6xl mx-auto px-6 py-16 border-t border-white/10 mt-10">
+    <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <div>
+        <h2 class="font-display text-xl font-bold text-white">Let’s build clear, resilient software.</h2>
+        <p class="text-sm text-zinc-400 mt-1">Available for product design, data visualization, and design systems consulting.</p>
+      </div>
+      <a href="mailto:alex.rivera.design@example.com" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-sm font-mono text-white transition">
+        alex.rivera.design@example.com
+      </a>
+    </div>
+  </footer>
+
+  <!-- Interactive LogiPulse AI Case Study Modal (#logipulse) -->
+  <div id="logipulse-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-md p-4 overflow-y-auto">
+    <div class="glass-panel border border-cyan-400/30 rounded-2xl max-w-3xl w-full p-6 sm:p-8 my-8 relative">
+      <div class="flex items-start justify-between gap-4 pb-5 border-b border-white/10">
+        <div>
+          <span class="font-mono text-xs text-cyan-300 uppercase tracking-wider">Interactive Case Study • #logipulse</span>
+          <h3 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">LogiPulse AI — Predictive Corridor & Risk Simulator</h3>
+        </div>
+        <button onclick="closeModal()" aria-label="Close modal" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 text-zinc-300 text-xs font-mono border border-white/10">
+          ESC / Close ✕
+        </button>
+      </div>
+
+      <div class="mt-6 space-y-6">
+        <p class="text-sm text-zinc-300 leading-relaxed">
+          <strong>Problem & Approach:</strong> Operations leads previously juggled fragmented spreadsheets and delayed carrier alerts. LogiPulse AI pairs probabilistic delay bands with interactive rerouting simulations so teams can weigh cost vs. on-time delivery before dispatching.
+        </p>
+
+        <!-- Interactive Scenario Simulator -->
+        <div class="rounded-xl bg-obsidian border border-white/10 p-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+            <span class="font-mono text-xs text-zinc-400">INTERACTIVE ROUTING SCENARIO</span>
+            <div class="flex gap-2">
+              <button onclick="setScenario('balanced')" id="btn-balanced" class="sim-btn px-3 py-1 rounded-md text-xs font-mono bg-cyan-400 text-zinc-950 font-semibold">Balanced</button>
+              <button onclick="setScenario('speed')" id="btn-speed" class="sim-btn px-3 py-1 rounded-md text-xs font-mono bg-surface text-zinc-300 border border-white/10">Priority Speed</button>
+              <button onclick="setScenario('cost')" id="btn-cost" class="sim-btn px-3 py-1 rounded-md text-xs font-mono bg-surface text-zinc-300 border border-white/10">Min Cost</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 text-center">
+            <div class="p-3 rounded-lg bg-surface border border-white/5">
+              <div class="text-xs text-zinc-400 font-mono">On-Time ETA</div>
+              <div id="sim-eta" class="text-xl font-mono font-semibold text-emerald-300 mt-1">94.2%</div>
+            </div>
+            <div class="p-3 rounded-lg bg-surface border border-white/5">
+              <div class
